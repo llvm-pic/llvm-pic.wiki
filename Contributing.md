@@ -39,7 +39,7 @@ Our PICMid implementation is located inside [this `llvm/lib/Target/PICMid` folde
 
 # VS Code Config
 
-As long as VS Code is installed alongside the C/C++ Extension Pack, the following block may be put inside a [VS Code workspace settings.json file](https://code.visualstudio.com/docs/editor/workspaces#_singlefolder-workspace-settings).
+As long as VS Code is installed alongside the C/C++ Extension Pack, the following block may be put inside a [VS Code workspace settings.json file](https://code.visualstudio.com/docs/editor/workspaces#_singlefolder-workspace-settings), i.e., `llvm/.vscode/settings.json`.
 
 ```json
 {
@@ -74,7 +74,7 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
 
 ```
 
-To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
+Having copy-and-pasted above config, proceed to open the `llvm` folder with VS Code. To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
 
 # Pull Requests
 
