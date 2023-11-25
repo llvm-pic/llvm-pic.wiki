@@ -74,7 +74,7 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
 
 ```
 
-Having copy-and-pasted above config, proceed to open the `llvm` folder with VS Code. To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
+Having copy-and-pasted above config, proceed with opening the [`llvm` folder](https://github.com/llvm-pic/llvm-pic/tree/develop/llvm) using VS Code. To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
 
 # Pull Requests
 
