@@ -3,6 +3,7 @@ Useful resources for implementing an PIC LLVM Backend
 ## LLVM MOS
 
 - [LLVM MOS Landing Page](https://llvm-mos.org/wiki/Welcome)
+- [LLVM MOS Pitch (YouTube)](https://youtu.be/2lW3WHPtmKo?si=lBVQi9jZSjJMZx9C)
 
 ## LLVM Guides
 
@@ -17,6 +18,9 @@ Useful resources for implementing an PIC LLVM Backend
 
 ## PIC
 
+- [PIC16F883 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/40001291H.pdf)
+- [PIC16F883 Memory Programming Specification](https://ww1.microchip.com/downloads/en/DeviceDoc/41287D.pdf)
 - [PIC instruction listings](https://en.wikipedia.org/wiki/PIC_instruction_listings)
 - [MPLAB® Integrated Programming Environment (IPE)](https://www.microchip.com/en-us/tools-resources/production/mplab-integrated-programming-environment) for programming a PIC with a given Intel HEX file
-- [Microchips INHX8M file format](https://www.lucidtechnologies.info/inhx8m.htm)
+- [MPASM Reference](https://ww1.microchip.com/downloads/en/DeviceDoc/33014L.pdf)
+- [Microchip's INHX8M file format](https://www.lucidtechnologies.info/inhx8m.htm)
