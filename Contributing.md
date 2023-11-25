@@ -19,7 +19,7 @@ mkdir -p llvm-pic/llvm/build && cd llvm-pic/llvm/build
 cmake .. -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid -DLLVM_TARGETS_TO_BUILD= -DLLVM_DEFAULT_TARGET_TRIPLE=picmid -DLLVM_ENABLE_ASSERTIONS=ON -DLLVM_ENABLE_PROJECTS=clang -DCMAKE_BUILD_TYPE=Debug
 
 # Compile everything
-cmake --build
+cmake --build .
 
 # List installed triples. `picmid` should be the only available triple as shown in the following example output:
 #  LLVM version 17.0.5
