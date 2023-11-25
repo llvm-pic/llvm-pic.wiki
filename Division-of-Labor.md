@@ -1,0 +1,3 @@
+- Hannes: Frontend Integration
+- Lenni: Core
+- Thanh: Low-Level Integration and Testing
