@@ -7,6 +7,7 @@ Useful resources for implementing an PIC LLVM Backend
 
 ## LLVM Guides
 
+- [Getting started with LLVM](https://llvm.org/docs/GettingStarted.html)
 - [Overview on creating an LLVM backend](https://llvm.org/docs/WritingAnLLVMBackend.html)
 - [Step-by-step guide on how to create an LLVM backend](http://jonathan2251.github.io/lbd/)
 - [Implementing an LLVM backend with GlobalISel](https://llvm.org/docs/GlobalISel/index.html)
