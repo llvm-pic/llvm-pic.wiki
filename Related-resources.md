@@ -23,4 +23,7 @@ Useful resources for implementing an PIC LLVM Backend
 - [PIC instruction listings](https://en.wikipedia.org/wiki/PIC_instruction_listings)
 - [MPLAB® Integrated Programming Environment (IPE)](https://www.microchip.com/en-us/tools-resources/production/mplab-integrated-programming-environment) for programming a PIC with a given Intel HEX file
 - [MPASM Reference](https://ww1.microchip.com/downloads/en/DeviceDoc/33014L.pdf)
+
+## PIC File Format
 - [Microchip's INHX8M file format](https://www.lucidtechnologies.info/inhx8m.htm)
+- [Executable and Linkable File](http://stffrdhrn.github.io/hardware/embedded/openrisc/2019/11/29/relocs.html)
