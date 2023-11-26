@@ -16,7 +16,7 @@ git clone https://github.com/llvm-pic/llvm-pic.git
 mkdir -p llvm-pic/llvm/build && cd llvm-pic/llvm/build
 
 # Run CMake to generate makefiles
-cmake .. -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=picmid -DLLVM_TARGETS_TO_BUILD= -DLLVM_DEFAULT_TARGET_TRIPLE=picmid -DLLVM_ENABLE_ASSERTIONS=ON -DLLVM_ENABLE_PROJECTS=clang -DCMAKE_BUILD_TYPE=Debug
+cmake .. -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid -DLLVM_TARGETS_TO_BUILD= -DLLVM_DEFAULT_TARGET_TRIPLE=picmid -DLLVM_ENABLE_ASSERTIONS=ON -DLLVM_ENABLE_PROJECTS=clang;lld -DCMAKE_BUILD_TYPE=Debug
 
 # Compile everything. May take up to an hour
 cmake --build .
