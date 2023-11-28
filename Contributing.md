@@ -81,11 +81,13 @@ More optimal build setup, for speed during developement:
 "-DCMAKE_BUILD_TYPE=Debug"
 "-DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid"
 "-DLLVM_DEFAULT_TARGET_TRIPLE=picmid-DLLVM_ENABLE_ASSERTIONS=OFF"
-"-DLLVM_CCACHE_BUILD=ON"
+//install ccache and increase cache size
+"-DLLVM_CCACHE_BUILD=ON" 
 "-DLLVM_OPTIMIZED_TABLEGEN=ON"
+// very significant, increases linking speed
 "-DBUILD_SHARED_LIBS=ON"
 "-DLLVM_BUILD_TESTS=OFF"
-"-DLLVM_TARGETS_TO_BUILD="clang""
+"-DLLVM_TARGETS_TO_BUILD=clang"
 "-DLLVM_PARALLEL_LINK_JOBS=4"
   ],
 }
