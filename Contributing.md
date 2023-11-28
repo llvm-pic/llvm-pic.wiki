@@ -76,6 +76,7 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
 
 More optimal build setup, for speed during developement:
 ```json
+{
   "cmake.configureArgs": [
 "-DCMAKE_BUILD_TYPE=Debug"
 "-DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid"
@@ -87,6 +88,7 @@ More optimal build setup, for speed during developement:
 "-DLLVM_TARGETS_TO_BUILD="clang""
 "-DLLVM_PARALLEL_LINK_JOBS=4"
   ],
+}
 ```
 
 
