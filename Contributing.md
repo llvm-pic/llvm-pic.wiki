@@ -75,7 +75,6 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
 ```
 
 More Optimal Build Setup:
-```
 -DCMAKE_BUILD_TYPE=Debug
 -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid
 -DLLVM_DEFAULT_TARGET_TRIPLE=picmid-DLLVM_ENABLE_ASSERTIONS=OFF
@@ -85,7 +84,7 @@ More Optimal Build Setup:
 -DLLVM_BUILD_TESTS=OFF Can be turned on for tests.
 -DLLVM_TARGETS_TO_BUILD="clang" Clang can be removed when target registration is fully working.
 -DLLVM_PARALLEL_LINK_JOBS=4 Increase depending on your hardware.
-```
+
 
 Having copy-and-pasted above config, proceed with opening the [`llvm` folder](https://github.com/llvm-pic/llvm-pic/tree/develop/llvm) using VS Code. To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
 
