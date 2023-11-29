@@ -1,3 +1,3 @@
 Welcome to the llvm-pic wiki!
 
-Refer to the pages displayed on the right-hand side to browse through this wiki's content.
+To browse through this wiki's content, refer to the pages displayed on the right-hand side. Come to [our Discord](https://discord.gg/zysbHnwMbQ) and say hi!
