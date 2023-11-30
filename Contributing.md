@@ -68,7 +68,7 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
     "-DLLVM_TARGETS_TO_BUILD=",
     "-DLLVM_DEFAULT_TARGET_TRIPLE=picmid",
     "-DLLVM_ENABLE_ASSERTIONS=On",
-    "-DLLVM_ENABLE_PROJECTS=clang"
+    "-DLLVM_ENABLE_PROJECTS=clang;lld"
   ],
 }
 
@@ -85,7 +85,7 @@ More optimal build setup, for speed during developement:
 "-DLLVM_OPTIMIZED_TABLEGEN=ON"
 "-DBUILD_SHARED_LIBS=ON"
 "-DLLVM_BUILD_TESTS=OFF"
-"-DLLVM_TARGETS_TO_BUILD=clang"
+"-DLLVM_TARGETS_TO_BUILD=clang;lld"
 "-DLLVM_PARALLEL_LINK_JOBS=4"
   ],
 }
