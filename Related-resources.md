@@ -32,3 +32,4 @@ Useful resources for implementing an PIC LLVM Backend
 ## Misc
 - [GAS Assembly Example](https://cs.lmu.edu/~ray/notes/gasexamples/)
 - [Linker Script Example](https://users.informatik.haw-hamburg.de/~krabat/FH-Labor/gnupro/5_GNUPro_Utilities/c_Using_LD/ldLinker_scripts.html)
+- [GNU PIC Simulator](https://sourceforge.net/p/gpsim/code/HEAD/tree/trunk/)
