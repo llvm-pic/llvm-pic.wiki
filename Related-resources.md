@@ -28,6 +28,7 @@ Useful resources for implementing an PIC LLVM Backend
 ## PIC File Format
 - [Microchip's INHX8M file format](https://www.lucidtechnologies.info/inhx8m.htm)
 - [Executable and Linkable Format](http://stffrdhrn.github.io/hardware/embedded/openrisc/2019/11/29/relocs.html)
+- [MPLAB Disassembly](https://forum.microchip.com/s/topic/a5C3l000000MazrEAC/t372275)
 
 ## Misc
 - [GAS Assembly Example](https://cs.lmu.edu/~ray/notes/gasexamples/)
