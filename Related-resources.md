@@ -1,10 +1,5 @@
 Useful resources for implementing an PIC LLVM Backend
 
-## LLVM MOS
-
-- [LLVM MOS Landing Page](https://llvm-mos.org/wiki/Welcome)
-- [LLVM MOS Pitch (YouTube)](https://youtu.be/2lW3WHPtmKo?si=lBVQi9jZSjJMZx9C)
-
 ## LLVM Guides
 
 - [Getting started with LLVM](https://llvm.org/docs/GettingStarted.html)
@@ -16,6 +11,14 @@ Useful resources for implementing an PIC LLVM Backend
 
 - [2018 LLVM Developers’ Meeting: A. Bradbury “LLVM backend development by example (RISC-V)”](https://www.youtube.com/watch?v=AFaIP-dF-RA)
 - [2017 LLVM Developers’ Meeting: J. Bogner & A. Nandakumar & D. Sanders “Tutorial: GlobalISel ”](https://www.youtube.com/watch?v=Zh4R40ZyJ2k)
+
+## LLVM MOS
+
+- [LLVM MOS Landing Page](https://llvm-mos.org/wiki/Welcome)
+- [LLVM MOS Pitch (YouTube)](https://youtu.be/2lW3WHPtmKo?si=lBVQi9jZSjJMZx9C)
+
+## Previous LLVM Backend Implementation for Microchip PIC MCUs
+- [Discourse thread to new backend](https://discourse.llvm.org/t/pic-micropchip-backend/36854)
 
 ## PIC
 
