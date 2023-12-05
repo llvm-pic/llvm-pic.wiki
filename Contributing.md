@@ -48,30 +48,29 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
     "*.inc": "cpp"
   },
   "C_Cpp.errorSquiggles": "enabled",
-  // Enforce LLVM's coding guidelines
-  "C_Cpp.codeAnalysis.clangTidy.checks.enabled": [
-    "llvm-*",
-    "modernize-*",
-    "cppcoreguidelines-*"
-  ],
-  "C_Cpp.clang_format_fallbackStyle": "LLVM",
-  // CMake config
   "cmake.debugConfig": {
     // Command Line Arguments passed to the currently selected CMake debug target, e.g., llvm-mc
-    "args": [
-      "-filetype=obj",
-      "${workspaceFolder}/test/MC/PICMid/jumpWithLabelRelocation.s"
-    ]
+    "args": [],
   },
+  "cmake.sourceDirectory": "${workspaceFolder}/../llvm",
+  "cmake.buildDirectory": "${workspaceFolder}/../llvm/build",
   "cmake.configureArgs": [
     "-DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid",
     "-DLLVM_TARGETS_TO_BUILD=",
     "-DLLVM_DEFAULT_TARGET_TRIPLE=picmid",
     "-DLLVM_ENABLE_ASSERTIONS=On",
-    "-DLLVM_ENABLE_PROJECTS=clang;lld"
+    "-DLLVM_ENABLE_PROJECTS=clang;lld",
+    "-DLLVM_CCACHE_BUILD=ON",
+    "-DBUILD_SHARED_LIBS=ON"
   ],
+  "C_Cpp.clang_format_style": "file",
+  "C_Cpp.codeAnalysis.clangTidy.checks.enabled": [
+    "llvm-*",
+    "modernize-*",
+    "cppcoreguidelines-*"
+  ],
+  "C_Cpp.clang_format_fallbackStyle": "LLVM"
 }
-
 ```
 
 More optimal build setup, for speed during developement:
