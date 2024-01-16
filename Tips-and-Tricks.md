@@ -1,6 +1,6 @@
 # LLD
 
-- Temporary build files created for LIT are stored under `build/tools/lld/test`
+- Temporary build files created for LIT (LLVM Integrated Tester) are stored under `build/tools/lld/test`
 
 # Clang
 
