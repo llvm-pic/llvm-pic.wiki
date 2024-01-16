@@ -55,3 +55,5 @@
 4. Configure your CMake project, set `clang` as your CMake debug target (refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md) for more information.
 5. [`clang_main` located inside the `clang/tools/driver/driver.cpp` file](https://github.com/llvm-pic/llvm-pic/blob/b841c41bee6cbd6a313568ef8209c6bd47fd8ba0/clang/tools/driver/driver.cpp#L378) serves as clang's entry point. You may set breakpoints inside `clang_main` to step through clang.
 6. Debug the clang CMake target.
+
+# MPLAB IPE
