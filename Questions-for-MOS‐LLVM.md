@@ -3,4 +3,5 @@
 - Elaborate on call tree ( Approach!!! )
 - How to deal with recursion ( we can't have recursion??? )
 - Concepts of GlobaISel ( lowering vs legalizing, libcalls vs self implementation, what instructions to support) 
+- Where do these [pass initialization functions](https://github.com/llvm-mos/llvm-mos/blob/2550bb77040d02108079482019d833802e76bab4/llvm/lib/Target/MOS/MOSTargetMachine.cpp#L62-L73) come from?
 - Tips and Tricks
