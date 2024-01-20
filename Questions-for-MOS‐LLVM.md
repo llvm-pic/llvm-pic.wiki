@@ -9,5 +9,8 @@
   - Are there guidelines for the general folder structures?
   - Any undocumented conventions we should be aware of?
 - Are all passes defined in `MOSPassConfig`?
-
+- What is the hold up for merging LLVM-MOS upstream?
+  - Deprecated LLVM features __attribute__(leaf)?
+  - What diffs?
+- How did you implement float ops?
 - Tips and Tricks
