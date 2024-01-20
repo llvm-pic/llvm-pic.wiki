@@ -22,6 +22,7 @@ Useful resources for implementing an PIC LLVM Backend
 
 ## PIC
 
+- [PICList routines](http://www.piclist.com/techref/microchip/routines.htm)
 - [PIC16F883 Datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/40001291H.pdf)
 - [PIC16F883 Memory Programming Specification](https://ww1.microchip.com/downloads/en/DeviceDoc/41287D.pdf)
 - [PIC instruction listings](https://en.wikipedia.org/wiki/PIC_instruction_listings)
