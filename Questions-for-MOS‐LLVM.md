@@ -20,8 +20,13 @@
   - Any undocumented conventions we should be aware of?
     - Be really good at C++
 - Are all passes defined in `MOSPassConfig`?
+  - yes
 - What is the hold up for merging LLVM-MOS upstream?
   - Deprecated LLVM features __attribute__(leaf)?
+    - "Can't call this in the compilation unit"
+    - should mean translation unit
+    - only way for stack analysis to work
+      - tells us that this function is not recursive.
   - What diffs?
     - Target stuff
     - XOR, OR carry flags
