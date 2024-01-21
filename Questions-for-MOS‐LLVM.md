@@ -20,6 +20,7 @@
   - With a libcall! How to compile and use libcalls? When is it desirable?
   - Lower it
   - Calling Convention
+  - CMake config
 - Tips and Tricks
 - ~~MVP~~
   - Not start with Assembler / Linker
