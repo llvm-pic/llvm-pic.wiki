@@ -37,7 +37,7 @@
   - Stay out of TableGen
     - SelectionDAG heavily depends on this btw
   - No floating point
-  - Next milestone: printf
+  - Next milestone: printf("%s", "Hello, World!")
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
