@@ -64,3 +64,4 @@
 - Scheduler
   - Reduce lifetimes
   - ispressurefinegrained ?
+  - assumed that physical registers are for calls etc.
