@@ -65,3 +65,5 @@
   - Reduce lifetimes
   - ispressurefinegrained ?
   - assumed that physical registers are for calls etc.
+- MOS
+  - 6809 based on LLVM-MOS
