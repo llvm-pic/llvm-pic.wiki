@@ -15,13 +15,19 @@
   - They are defined using the macro [`INITIALIZE_PASS`](https://github.com/llvm-mos/llvm-mos/blob/2550bb77040d02108079482019d833802e76bab4/llvm/include/llvm/PassSupport.h#L38-L50)
 - LLVM Coding Standards
   - Are there guidelines for the general folder structures?
-    
+    - LLVM, LLDB has different coding guidelines
+    - clangd helps
   - Any undocumented conventions we should be aware of?
     - Be really good at C++
 - Are all passes defined in `MOSPassConfig`?
 - What is the hold up for merging LLVM-MOS upstream?
   - Deprecated LLVM features __attribute__(leaf)?
   - What diffs?
+    - Target stuff
+    - XOR, OR carry flags
+    - Different size pointers and registers
+    - Assumes addressing mode, register + immediate + register * scale
+    - loop optimizations
 - ~~How did you implement float ops?~~
   - With a libcall! How to compile and use libcalls? When is it desirable?
   - Lower it
