@@ -21,6 +21,8 @@
   - Lower it
   - Calling Convention
   - CMake config
+  - Compiler-RT
+  - Barrelshifter
 - Tips and Tricks
 - ~~MVP~~
   - Not start with Assembler / Linker
