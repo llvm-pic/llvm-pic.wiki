@@ -8,6 +8,7 @@
   - More difficult to not have recursion in LLVM than to have recursion
 - Concepts of GlobaISel ( lowering vs legalizing, libcalls vs self implementation, what instructions to support) 
   - Mature enough to be used in production
+  - Never constrain the compiler until its time
 - ~~Where do these [pass initialization functions](https://github.com/llvm-mos/llvm-mos/blob/2550bb77040d02108079482019d833802e76bab4/llvm/lib/Target/MOS/MOSTargetMachine.cpp#L62-L73) come from?~~
   - They are defined using the macro [`INITIALIZE_PASS`](https://github.com/llvm-mos/llvm-mos/blob/2550bb77040d02108079482019d833802e76bab4/llvm/include/llvm/PassSupport.h#L38-L50)
 - LLVM Coding Standards
