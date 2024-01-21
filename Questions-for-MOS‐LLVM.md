@@ -28,6 +28,7 @@
   - Fake pass which print assembly
   - Sales Pitch
   - Focus on getting it to compile at all
+  - Set up IDE (integral)
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
