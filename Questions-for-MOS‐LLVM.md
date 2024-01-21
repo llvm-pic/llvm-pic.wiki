@@ -27,6 +27,7 @@
     - should mean translation unit
     - only way for stack analysis to work
       - tells us that this function is not recursive.
+    - SSA copy pastable
   - What diffs?
     - Target stuff
     - XOR, OR carry flags
