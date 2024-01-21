@@ -15,3 +15,6 @@
 - ~~How did you implement float ops?~~
   - With a libcall! How to compile and use libcalls? When is it desirable?
 - Tips and Tricks
+- ~~MVP~~
+  - Not start with Assembler / Linker
+  - Emphasis on codegen
