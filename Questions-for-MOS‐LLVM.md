@@ -49,3 +49,6 @@
   - musl
   - anything BSD code
   - rely on third party code if possible
+- Legalizer
+  - Many ways to compare integers
+  - One compare is the negation of another compare.
