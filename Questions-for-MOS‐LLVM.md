@@ -37,9 +37,11 @@
   - Stay out of TableGen
     - SelectionDAG heavily depends on this btw
   - No floating point
+  - Next milestone: printf
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
   - libgcc
   - musl
   - anything BSD code
+  - rely on third party code if possible
