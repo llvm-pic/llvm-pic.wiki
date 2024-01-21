@@ -18,6 +18,8 @@
   - What diffs?
 - ~~How did you implement float ops?~~
   - With a libcall! How to compile and use libcalls? When is it desirable?
+  - Lower it
+  - Calling Convention
 - Tips and Tricks
 - ~~MVP~~
   - Not start with Assembler / Linker
@@ -31,6 +33,7 @@
   - Set up IDE (integral), Text Search because of TableGen
   - Stay out of TableGen
     - SelectionDAG heavily depends on this btw
+  - No floating point
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
