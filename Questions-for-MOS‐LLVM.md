@@ -47,6 +47,8 @@
   - Do not naively copy and paste from other Backends
   - Refrain from using combiners at first
   - Branches loved by old targets, avoided by new targets
+  - Switch instructions
+    - Lower switch to if statements
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
