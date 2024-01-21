@@ -38,6 +38,8 @@
     - SelectionDAG heavily depends on this btw
   - No floating point
   - Next milestone: printf("%s", "Hello, World!")
+  - [sieve.c](https://gist.github.com/hotpaw2/36f1cb005ecf79d94c76) as benchmark
+  - CoreMark as hall mark benchmark
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
