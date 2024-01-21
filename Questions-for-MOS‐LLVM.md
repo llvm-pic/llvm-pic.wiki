@@ -12,5 +12,6 @@
 - What is the hold up for merging LLVM-MOS upstream?
   - Deprecated LLVM features __attribute__(leaf)?
   - What diffs?
-- How did you implement float ops?
+- ~~How did you implement float ops?~~
+  - With a libcall! How to compile and use libcalls? When is it desirable?
 - Tips and Tricks
