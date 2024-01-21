@@ -30,6 +30,7 @@
   - Focus on getting it to compile at all
   - Set up IDE (integral), Text Search because of TableGen
   - Stay out of TableGen
+    - SelectionDAG heavily depends on this btw
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
