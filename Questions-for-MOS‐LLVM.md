@@ -23,7 +23,7 @@
   - yes
 - What is the hold up for merging LLVM-MOS upstream?
   - Deprecated LLVM features __attribute__(leaf)?
-    - "Can't call this in the compilation unit"
+    - "Can't call this in the compilation unit" gcc definition
     - should mean translation unit
     - only way for stack analysis to work
       - tells us that this function is not recursive.
