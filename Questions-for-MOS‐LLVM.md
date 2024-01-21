@@ -18,6 +18,11 @@
 - ~~MVP~~
   - Not start with Assembler / Linker
   - Emphasis on codegen
-  - C compiler
+  - C17 / C++ compiler
+  - Clangd
+  - End to end from clang to assembly
+  - Fake pass which print assembly
+  - Sales Pitch
 - ~~PIC~~
-  soft stack
+  - soft stack
+  - LLVM excels in scheduling
