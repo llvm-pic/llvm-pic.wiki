@@ -61,3 +61,5 @@
 - Legalizer
   - Many ways to compare integers
   - One compare is the negation of another compare.
+- Scheduler
+  - Reduce lifetimes
