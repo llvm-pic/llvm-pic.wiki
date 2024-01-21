@@ -49,6 +49,7 @@
   - Branches loved by old targets, avoided by new targets
   - Switch instructions
     - Lower switch to if statements
+  - Jump Tables
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
