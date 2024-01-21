@@ -27,6 +27,7 @@
   - End to end from clang to assembly
   - Fake pass which print assembly
   - Sales Pitch
+  - Focus on getting it to compile at all
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
