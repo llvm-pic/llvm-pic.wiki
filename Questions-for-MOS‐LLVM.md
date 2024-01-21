@@ -19,3 +19,5 @@
   - Not start with Assembler / Linker
   - Emphasis on codegen
   - C compiler
+- ~~PIC~~
+  soft stack
