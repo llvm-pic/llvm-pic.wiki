@@ -1,6 +1,8 @@
 
 - Explain which optimisations benefit from more registers
 - Elaborate on call tree ( Approach!!! )
+  - Frame setup
+  - Takes instructions which saves something to the stack
 - How to deal with recursion ( we can't have recursion??? )?
   - More difficult to not have recursion in LLVM than to have recursion
 - Concepts of GlobaISel ( lowering vs legalizing, libcalls vs self implementation, what instructions to support) 
