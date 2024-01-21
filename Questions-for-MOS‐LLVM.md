@@ -40,3 +40,6 @@
 - ~~PIC~~
   - soft stack
   - LLVM excels in scheduling
+  - libgcc
+  - musl
+  - anything BSD code
