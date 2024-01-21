@@ -15,7 +15,9 @@
   - They are defined using the macro [`INITIALIZE_PASS`](https://github.com/llvm-mos/llvm-mos/blob/2550bb77040d02108079482019d833802e76bab4/llvm/include/llvm/PassSupport.h#L38-L50)
 - LLVM Coding Standards
   - Are there guidelines for the general folder structures?
+    
   - Any undocumented conventions we should be aware of?
+    - Be really good at C++
 - Are all passes defined in `MOSPassConfig`?
 - What is the hold up for merging LLVM-MOS upstream?
   - Deprecated LLVM features __attribute__(leaf)?
