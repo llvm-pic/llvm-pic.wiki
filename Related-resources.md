@@ -6,12 +6,12 @@ Useful resources for implementing an PIC LLVM Backend
 - [Overview on creating an LLVM backend](https://llvm.org/docs/WritingAnLLVMBackend.html)
 - [Step-by-step guide on how to create an LLVM backend](http://jonathan2251.github.io/lbd/)
 - [Implementing an LLVM backend with GlobalISel](https://llvm.org/docs/GlobalISel/index.html)
-  - [BPF, a reference GlobalISel implementation](https://github.com/llvm-pic/llvm-pic/tree/develop/llvm/lib/Target/BPF)
 ## LLVM Talks
 
 - [2018 LLVM Developers’ Meeting: A. Bradbury “LLVM backend development by example (RISC-V)”](https://www.youtube.com/watch?v=AFaIP-dF-RA)
 - [2017 LLVM Developers’ Meeting: J. Bogner & A. Nandakumar & D. Sanders “Tutorial: GlobalISel ”](https://www.youtube.com/watch?v=Zh4R40ZyJ2k)
-
+  - ~~[BPF, a reference GlobalISel implementation](https://github.com/llvm-pic/llvm-pic/tree/develop/llvm/lib/Target/BPF)~~
+    - They did not actually merge their code upstream 💀
 ## LLVM MOS
 
 - [LLVM MOS Landing Page](https://llvm-mos.org/wiki/Welcome)
