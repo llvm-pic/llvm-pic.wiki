@@ -6,6 +6,8 @@ Useful resources for implementing an PIC LLVM Backend
 - [Overview on creating an LLVM backend](https://llvm.org/docs/WritingAnLLVMBackend.html)
 - [Step-by-step guide on how to create an LLVM backend](http://jonathan2251.github.io/lbd/)
 - [Implementing an LLVM backend with GlobalISel](https://llvm.org/docs/GlobalISel/index.html)
+- [In-depth guide to backend development](https://eli.thegreenplace.net/2012/11/24/life-of-an-instruction-in-llvm/)
+
 ## LLVM Talks
 
 - [2018 LLVM Developers’ Meeting: A. Bradbury “LLVM backend development by example (RISC-V)”](https://www.youtube.com/watch?v=AFaIP-dF-RA)
