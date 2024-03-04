@@ -12,6 +12,8 @@ Follow [Microchip's guide on installing MPLAB X](https://developerhelp.microchip
 ![Bildschirmfoto 2024-03-04 um 14 37 29](https://github.com/llvm-pic/llvm-pic/assets/50841263/3be40c04-2115-48c2-b450-60c0a7f46402)
 
 3. Input the filename of your LLVM-PIC prebuilt hex file. Select the target PIC MCU, e.g., PIC16F883 and the flash devices used to program your hex file onto your desired PIC MCU.
+   - Ensure to set the project root containing your hex file. By default, it is adjacent to your hex file. This risks overwriting it when rebuilding LLVM-PIC.
+   - Hex files generated as part of a LLD test case are stored under `build/tools/lld/test/ELF/Output/${YOUR_TEST_CASE}`
 
 ![Bildschirmfoto 2024-03-04 um 14 39 26](https://github.com/llvm-pic/llvm-pic/assets/50841263/5a45ba5d-029e-4fb8-a68c-1bced899f60d)
 
