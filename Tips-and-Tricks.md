@@ -56,4 +56,31 @@
 5. [`clang_main` located inside the `clang/tools/driver/driver.cpp` file](https://github.com/llvm-pic/llvm-pic/blob/b841c41bee6cbd6a313568ef8209c6bd47fd8ba0/clang/tools/driver/driver.cpp#L378) serves as clang's entry point. You may set breakpoints inside `clang_main` to step through clang.
 6. Debug the clang CMake target.
 
+# Using VSCode Tasks
+A better way is to use tasks such as the following, then run these tasks using cmake task runner.
+```
+   {
+      "name": "llc debug",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/llc",
+      "stopAtEntry": true,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "args": [
+        "-debug",
+        "main.ll",
+      ],
+      "MIMode": "gdb",
+      "setupCommands": [
+        {
+          "description": "Test llc",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true,
+        }
+      ]
+    },
+```
+
 # MPLAB IPE
