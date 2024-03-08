@@ -1,0 +1,15 @@
+The unit tests of our project are located in the following folders:
+
+- For `CodeGen` (i.e., turning LLVM IR into MIR): https://github.com/llvm-pic/llvm-pic/tree/develop/llvm/test/CodeGen/PICMid
+- For `MC` (i.e., turning GAS-formatted assembly into machine code): https://github.com/llvm-pic/llvm-pic/tree/develop/llvm/test/MC/PICMid
+- For `LLD` (i.e., combining LLVM-PIC object files into a single executable): https://github.com/llvm-pic/llvm-pic/tree/develop/lld/test/ELF
+  - Our PICMid tests are stored alongside tests from other architectures.
+  - Our tests are prefixed with `picmid-`
+
+After building LLVM as specified in [Contributing](https://github.com/llvm-pic/llvm-pic/wiki/Contributing), you can run these tests using the following CMake targets:
+
+- For `CodeGen`: `check-llvm-codegen-picmid`
+- For `MC`: `check-llvm-mc-picmid`
+- For `LLD`: `check-lld-elf`
+
+See [this CLI CMake guide](https://cliutils.gitlab.io/modern-cmake/chapters/intro/running.html) or this [this VS Code CMake guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/build.md#build-a-single-target) for more information on CMake usage.
