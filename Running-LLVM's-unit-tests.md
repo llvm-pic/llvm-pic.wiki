@@ -6,7 +6,7 @@ The unit tests of our project are located in the following folders:
   - Our PICMid tests are stored alongside tests from other architectures.
   - Our tests are prefixed with `picmid-`
 
-After building LLVM as specified in [Contributing](https://github.com/llvm-pic/llvm-pic/wiki/Contributing) (make sure "-DLLVM_INCLUDE_TESTS=ON"), you can run these tests using the following CMake targets:
+After building LLVM as specified in [Contributing](https://github.com/llvm-pic/llvm-pic/wiki/Contributing) (make sure `"-DLLVM_INCLUDE_TESTS=ON"`), you can run these tests using the following CMake targets:
 
 - For `CodeGen`: `check-llvm-codegen-picmid`
 - For `MC`: `check-llvm-mc-picmid`
