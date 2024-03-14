@@ -14,8 +14,8 @@ For more questions or anything else, come to [our Discord](https://discord.gg/zy
 This section lists wiki pages which may be helpful for contributing:
 
 - Debugging (might as well quit if you haven‘t set up an debug environment 💀)
-  - [Deploying and testing LLVM-PIC CodeGen on target](https://github.com/llvm-pic/llvm-pic/wiki/MPLAB-X)
   - [Setting up VS Code](https://github.com/llvm-pic/llvm-pic/wiki/Contributing#vs-code-config)
+  - [Deploying and testing LLVM-PIC CodeGen on target](https://github.com/llvm-pic/llvm-pic/wiki/MPLAB-X)
 - `PICMid` target
   - [PICMid MIR instruction selection](https://github.com/llvm-pic/llvm-pic/wiki/PICMid-Instruction-Set)
   - [Calling Convention](https://github.com/llvm-pic/llvm-pic/wiki/Calling-Convention)
