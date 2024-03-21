@@ -4,7 +4,10 @@ The unit tests of our project are located in the following folders:
 - For `MC` (i.e., turning GAS-formatted assembly into machine code): https://github.com/llvm-pic/llvm-pic/tree/develop/llvm/test/MC/PICMid
 - For `LLD` (i.e., combining LLVM-PIC object files into a single executable): https://github.com/llvm-pic/llvm-pic/tree/develop/lld/test/ELF
   - Our PICMid tests are stored alongside tests from other architectures.
-  - Our tests are prefixed with `picmid-`
+  - Our tests are prefixed with `picmid-`, e.g., 
+    - https://github.com/llvm-pic/llvm-pic/blob/develop/lld/test/ELF/picmid-basic-mir.s
+    - https://github.com/llvm-pic/llvm-pic/blob/develop/lld/test/ELF/picmid-pcabs11.s
+    - https://github.com/llvm-pic/llvm-pic/blob/develop/lld/test/ELF/picmid-pic16f883-blinky.s
 
 After building LLVM as specified in [Contributing](https://github.com/llvm-pic/llvm-pic/wiki/Contributing) (make sure `"-DLLVM_INCLUDE_TESTS=ON"`), you can run these tests using the following CMake targets:
 
