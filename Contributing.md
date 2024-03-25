@@ -73,25 +73,6 @@ As long as VS Code is installed alongside the C/C++ Extension Pack, the followin
 }
 ```
 
-More optimal build setup, for speed during developement:
-```json
-{
-  "cmake.configureArgs": [
-    "-DCMAKE_BUILD_TYPE=Debug",
-    "-DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid",
-    "-DLLVM_DEFAULT_TARGET_TRIPLE=picmid",
-    "-DLLVM_ENABLE_ASSERTIONS=OFF",
-    "-DLLVM_CCACHE_BUILD=ON",
-    "-DLLVM_OPTIMIZED_TABLEGEN=ON",
-    "-DBUILD_SHARED_LIBS=ON",
-    "-DLLVM_BUILD_TESTS=OFF",
-    "-DLLVM_TARGETS_TO_BUILD=clang;lld",
-    "-DLLVM_PARALLEL_LINK_JOBS=4"
-  ],
-}
-```
-
-
 Having copy-and-pasted above config, proceed with opening the [`llvm` folder](https://github.com/llvm-pic/llvm-pic/tree/develop/llvm) using VS Code. To debug and / or launch a CMake target, refer to [this guide](https://github.com/microsoft/vscode-cmake-tools/blob/main/docs/debug-launch.md). You may specify command line arguments in the VS Code settings, e.g., `.vscode/settings.json`.
 
 # Pull Requests
